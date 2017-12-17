@@ -1,6 +1,7 @@
 Roadmap
 
-- Autocomplete functions
-- Show functions pointing to target
+- Autocomplete functions (DONE)
+- Show functions pointing to a target
 - Capability to search for symbols
 - Syntax checking
+- Batch function rename
